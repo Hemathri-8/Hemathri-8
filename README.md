@@ -2,21 +2,21 @@
 
 # 👋 Hi, I'm Hemathri M
 
-### 💻 Software Developer
+### 💻 Full Stack Software Developer
 
 <p>
-  <em>Building practical applications • Learning continuously • Turning ideas into code</em>
+  <em>Building practical full-stack applications • Customizing enterprise systems • Turning ideas into code</em>
 </p>
 
 <p>
   <a href="https://github.com/Hemathri-8">
     <img src="https://img.shields.io/badge/GitHub-Hemathri--8-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/hemathri-m-3bb02a355">
     <img src="https://img.shields.io/badge/LinkedIn-Hemathri%20M-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:hemathrim8@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
@@ -28,11 +28,12 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Developer** and **2026 B.Tech IT graduate** interested in creating practical applications and understanding what happens behind the code.
+I'm a **Full Stack Software Developer** and **2026 B.Tech IT graduate** focused on building practical web and mobile applications and customizing real-world enterprise systems.
 
-My current toolkit includes **Java, JavaScript, MySQL, HTML & CSS**, while I'm diving deeper into **DSA and Spring Boot**.
-
-I enjoy experimenting with projects, breaking things, fixing them, and picking up something new with every build.
+- 💼 **Experience:** Interned as a **Java Full Stack Intern** at **Besant Technology** and accepted a **Full Stack Java Developer Intern** role at **The Skybrisk**.
+- 🛠️ **Core Stack:** Java, Spring Boot, REST APIs, JWT Authentication, MySQL, PHP, Vue.js, JavaScript, React.js & Flutter.
+- 🚀 **Currently Building:** Full-stack booking systems and custom HRMS automation workflows.
+- 🎯 **Goal:** Turning clean architecture and backend logic into smooth, user-friendly applications.
 
 ---
 
@@ -40,40 +41,66 @@ I enjoy experimenting with projects, breaking things, fixing them, and picking u
 
 <div align="center">
 
-### Programming & Development
-
+### Languages & Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=java,javascript,html,css,mysql" />
+  <img src="https://skillicons.dev/icons?i=java,spring,php,js,mysql" />
 </p>
 
-### Currently Exploring
-
+### Frontend & Mobile
 <p>
-  <img src="https://skillicons.dev/icons?i=spring" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-000000?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,vue,flutter,dart" />
+</p>
+
+### Tools & Environment
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,androidstudio,vscode" />
 </p>
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+### 🏢 [IdeaGenSysHRMS — Custom HRMS Case Study](https://github.com/Hemathri-8/IdeaGenSysHRMS)
+*Internship Project (Private Source Code — Documentation & UI Showcase)*
+
+A customized Human Resource Management System built on top of open-source **OrangeHRM** for internal company HR and employee management.
+- Built **automatic salary payslip generation** workflows from structured salary components.
+- Developed an **automated employee letter publishing** module (Offer, Appointment, Experience, Relieving, Increment, Promotion letters, etc.).
+- Restructured **pay grade classifications (L1–L6)** across PHP controllers and services.
+- Customized **Company Hierarchy** views, Vue.js salary component dropdowns, tab UI alignment, and full white-label branding.
+
+**Built with:** `PHP` `Vue.js` `MySQL` `XAMPP` `OrangeHRM`
+
+---
+
+### 🏨 Hotel Room Booking System
+A full-stack hotel room booking application featuring a RESTful backend and cross-platform mobile frontend.
+- Implemented backend APIs with **Java Spring Boot** connected to a **MySQL** database.
+- Built the mobile interface in **Flutter** with HTTP integration and local state persistence (`shared_preferences`).
+
+**Built with:** `Java` `Spring Boot` `MySQL` `Flutter` `REST APIs`
+
+---
 
 ### 🚗 Vehicle Management System
-
 A Java-based application designed to manage vehicle-related operations efficiently.
 
-**Built with**
+**Built with:** `Java`
 
-`Java`
+---
+
+## 💼 Internship Experience
+
+- **Full Stack Java Developer Intern** — *The Skybrisk* (Remote, 2026)
+- **Java Full Stack Intern** — *Besant Technology*
 
 ---
 
 ## 🎓 Education
 
 ### B.Tech — Information Technology
-
 **2026 Graduate**
 
 ---
@@ -86,23 +113,13 @@ A Java-based application designed to manage vehicle-related operations efficient
 
 ---
 
-## 📈 GitHub
+## 📈 GitHub Stats
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Hemathri-8&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" height="165"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemathri-8&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" height="165"/>
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-<div align="center">
-
-`DSA` &nbsp; • &nbsp; `Spring Boot` 
 
 </div>
 
