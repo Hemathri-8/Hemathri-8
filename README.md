@@ -17,7 +17,7 @@ Right now, I'm a **Software Engineer Intern** at **Ideagensys Software Pvt Ltd**
 
 ### Projects
 
-#### [IdeaGenSysHRMS](https://github.com/Hemathri-8/IdeaGenSysHRMS) · *Internal Internship Case Study*
+#### [IdeaGenSysHRMS](https://github.com/Hemathri-8/IdeaGenSysHRMS)
 Customized HR and employee management platform built on open-source OrangeHRM *(source code private; documentation & sanitized UI only)*.
 - Automated salary payslip generation and employee letter publishing (Offer, Appointment, Experience, Relieving, Increment, Promotion, etc.).
 - Restructured pay grade classifications (L1–L6), customized the Company Hierarchy view, and aligned internal UI modules.
