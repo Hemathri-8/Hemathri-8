@@ -2,10 +2,10 @@
 
 # 👋 Hi, I'm Hemathri M
 
-### 💻 Full Stack Software Developer
+### 💻 Software Engineer
 
 <p>
-  <em>Building practical full-stack applications • Customizing enterprise systems • Turning ideas into code</em>
+  <em>Bangalore, India &nbsp;•&nbsp; Building secure REST APIs & database-driven applications</em>
 </p>
 
 <p>
@@ -28,87 +28,85 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Software Developer** and **2026 B.Tech IT graduate** focused on building practical web and mobile applications and customizing real-world enterprise systems.
+Software Engineer with **7+ months of hands-on internship experience** building secure REST APIs and database-driven applications using **Java, Spring Boot, and MySQL**.
 
-- 💼 **Experience:** Interned as a **Java Full Stack Intern** at **Besant Technology** and accepted a **Full Stack Java Developer Intern** role at **The Skybrisk**.
-- 🛠️ **Core Stack:** Java, Spring Boot, REST APIs, JWT Authentication, MySQL, PHP, Vue.js, JavaScript, React.js & Flutter.
-- 🚀 **Currently Building:** Full-stack booking systems and custom HRMS automation workflows.
-- 🎯 **Goal:** Turning clean architecture and backend logic into smooth, user-friendly applications.
+- 💼 Currently a **Software Engineer Intern** at **Ideagensys Software Pvt Ltd**, Bangalore, with prior full-stack experience at **BDREAMZ Global Solutions Pvt Ltd**, Chennai.
+- 🧩 Strong in **OOP, debugging, and Git-based workflows**.
+- 🎯 Seeking a **Junior Software Engineer** or **Java Developer** role.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
+
+- **Languages:** Java, Python, JavaScript, SQL
+- **Backend:** Core Java, Java 8+ (Streams, Lambdas), Spring Boot, Spring Security, Spring Data JPA, JDBC, REST APIs, JWT, JSP
+- **Frontend & Database:** HTML5, CSS3, JavaScript, MySQL, PostgreSQL
+- **Tools & Concepts:** Git, GitHub, Maven, IntelliJ IDEA, VS Code, Postman, OOP, Collections Framework, JSON, Agile
+- **Generative AI:** LLMs, Retrieval-Augmented Generation (RAG), Prompt Design, Agentic AI
 
 <div align="center">
 
-### Languages & Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,php,js,mysql" />
-</p>
-
-### Frontend & Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,vue,flutter,dart" />
-</p>
-
-### Tools & Environment
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,androidstudio,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,spring,mysql,postgres,html,css,git,github,maven,idea,vscode,postman" />
 </p>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 💼 Experience
+
+### Software Engineer Intern — *Ideagensys Software Pvt Ltd, Bangalore*
+`Nov 2026 – Present`
+- Develop and enhance core application modules using **Java** and **MySQL**, translating business requirements into clean, maintainable backend logic and database operations.
+- Debug and resolve functional defects using **IntelliJ IDEA**, performing root-cause analysis to improve application stability and reduce issue turnaround time in an Agile team.
+
+### Java Full Stack Developer Intern — *BDREAMZ Global Solutions Pvt Ltd, Chennai*
+`Apr 2026 – Sep 2026`
+- Built core banking transaction logic in **Java** using OOP principles, with validation for deposits, withdrawals, and secure PIN changes.
+- Designed relational **MySQL** schemas and integrated data persistence through **JDBC**, ensuring ACID-compliant transaction records and automated mini-statement generation.
+
+---
+
+## 🚀 Projects
 
 ### 🏢 [IdeaGenSysHRMS — Custom HRMS Case Study](https://github.com/Hemathri-8/IdeaGenSysHRMS)
 *Internship Project (Private Source Code — Documentation & UI Showcase)*
 
 A customized Human Resource Management System built on top of open-source **OrangeHRM** for internal company HR and employee management.
-- Built **automatic salary payslip generation** workflows from structured salary components.
-- Developed an **automated employee letter publishing** module (Offer, Appointment, Experience, Relieving, Increment, Promotion letters, etc.).
-- Restructured **pay grade classifications (L1–L6)** across PHP controllers and services.
-- Customized **Company Hierarchy** views, Vue.js salary component dropdowns, tab UI alignment, and full white-label branding.
-
-**Built with:** `PHP` `Vue.js` `MySQL` `XAMPP` `OrangeHRM`
+- Built **automatic salary payslip generation** workflows from structured employee salary components.
+- Developed an **automated employee letter publishing** module (Offer Letter, Appointment Letter, Experience / Service Letter, Relieving Letter, Increment / Appraisal Letter, Promotion Letter, etc.).
+- Customized the **Company Hierarchy** view, **pay grade classifications (L1–L6)**, salary component dropdowns, tab UI alignment, and full white-label branding.
 
 ---
 
 ### 🏨 Hotel Room Booking System
-A full-stack hotel room booking application featuring a RESTful backend and cross-platform mobile frontend.
-- Implemented backend APIs with **Java Spring Boot** connected to a **MySQL** database.
-- Built the mobile interface in **Flutter** with HTTP integration and local state persistence (`shared_preferences`).
-
-**Built with:** `Java` `Spring Boot` `MySQL` `Flutter` `REST APIs`
+`Java` `Spring Boot` `Spring Security` `Spring Data JPA` `MySQL` `JWT` `Maven`
+- Developed a RESTful booking application with custom date-overlap validation that prevents double-bookings.
+- Secured API endpoints with stateless **JWT authentication** and **BCrypt password encoding**, letting authenticated users create and manage reservations.
 
 ---
 
-### 🚗 Vehicle Management System
-A Java-based application designed to manage vehicle-related operations efficiently.
-
-**Built with:** `Java`
-
----
-
-## 💼 Internship Experience
-
-- **Full Stack Java Developer Intern** — *The Skybrisk* (Remote, 2026)
-- **Java Full Stack Intern** — *Besant Technology*
+### 🚗 Vehicle Rental System
+`Java` `OOP`
+- Designed a modular rental system modelling multiple vehicle types with customised rental rates.
+- Applied encapsulation and business logic to manage vehicle availability, validate bookings, and compute rental charges.
 
 ---
 
 ## 🎓 Education
 
-### B.Tech — Information Technology
-**2026 Graduate**
+- **B.Tech, Information Technology** — Prathyusha Engineering College, Chennai (`2022–2026`) | CGPA: `7.11`
+- **Higher Secondary (12th)** — Sri Venkateswara Matriculation Higher Secondary School, Thiruvallur (`2022`)
+- **Secondary School (10th)** — Sri Venkateswara Matriculation Higher Secondary School, Thiruvallur (`2020`)
 
 ---
 
 ## 🏆 Certifications
 
-- 🟨 **JavaScript Intermediate** — HackerRank
-- 🟦 **Software Engineering** — JPMorgan Chase & Co.
+- 🟨 **JavaScript** — HackerRank
+- ☕ **Java** — Intellipaat
+- 🗄️ **SQL** — Scaler
 - 🟩 **REST API** — HackerRank
 
 ---
@@ -150,3 +148,4 @@ A Java-based application designed to manage vehicle-related operations efficient
 ⭐ **Thanks for visiting my profile!**
 
 </div>
+```[cite: 2]
