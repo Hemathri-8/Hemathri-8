@@ -7,9 +7,13 @@
 
 ### About
 
-Software Engineer focused on building reliable backend services, REST APIs, and database-driven applications with **Java, Spring Boot, and MySQL**.
+### About
 
-Currently a **Software Engineer Intern** at **Ideagensys Software Pvt Ltd**, Bangalore, and open to **Junior Software Engineer** and **Java Developer** roles.
+I'm a Software Engineer based in Bangalore, focused on building reliable backend services, clean REST APIs, and database-driven applications with **Java, Spring Boot, and MySQL**.
+
+I enjoy working on the practical side of software engineering—turning messy real-world workflows (like payroll automation, double-booking prevention, and secure authentication) into predictable, maintainable backend logic. Most of my time goes into writing clean OOP code, designing relational schemas, debugging root causes, and working in Git-based Agile teams.
+
+Right now, I'm a **Software Engineer Intern** at **Ideagensys Software Pvt Ltd**, contributing to core application modules and database operations while expanding into **Generative AI**, **LLMs**, **RAG**, **Agentic AI**, and **Spring AI**. I'm currently open to **Junior Software Engineer** and **Java Developer** roles.
 
 ---
 
