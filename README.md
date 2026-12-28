@@ -5,7 +5,6 @@
 
 <br>
 
-
 ### About
 
 I'm a Software Engineer based in Bangalore, focused on building reliable backend services, clean REST APIs, and database-driven applications with **Java, Spring Boot, and MySQL**.
