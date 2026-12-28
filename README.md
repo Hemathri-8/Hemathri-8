@@ -1,83 +1,59 @@
-<div align="center">
-
 # Hemathri M
-**Software Engineer** · Bangalore, India  
-*Backend engineering, REST APIs, and relational database design.*
+Software Engineer · Bangalore, India
 
-[LinkedIn](https://www.linkedin.com/in/hemathri-m-3bb02a355) &nbsp;·&nbsp; [Email](mailto:hemathrim8@gmail.com) &nbsp;·&nbsp; [Resume](https://drive.google.com/file/d/1MXic7t27EpPxyxALrUMIsIxMhweho5Vb/view?usp=drive_link) &nbsp;·&nbsp; [GitHub](https://github.com/Hemathri-8)
+I build reliable backend services, clean REST APIs, and database-driven web applications—mostly with **Java**, **Spring Boot**, and **MySQL**. Right now I'm interning at **Ideagensys Software Pvt Ltd**, and I'm open to **Junior Software Engineer** and **Java Developer** roles.
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/hemathri-m-3bb02a355) &nbsp;·&nbsp; [Email](mailto:hemathrim8@gmail.com) &nbsp;·&nbsp; [Resume](https://drive.google.com/file/d/1MXic7t27EpPxyxALrUMIsIxMhweho5Vb/view?usp=drive_link)
 
-<br>
+---
 
-### About
+### What I'm Building & Working On
 
-I'm a Software Engineer focused on building reliable backend services and database-driven applications with **Java, Spring Boot, and MySQL**. I enjoy translating real-world operational problems—from payroll automation to booking conflicts and secure authentication—into clean, maintainable code.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Hemathri-8/IdeaGenSysHRMS">IdeaGenSysHRMS</a></b> <sub><i>(Case Study)</i></sub><br/>
+      <sub>Internal HRMS customized on top of OrangeHRM during my internship.</sub><br/><br/>
+      Automated salary payslip generation, employee letter publishing (Offer, Appointment, Experience, Relieving, Increment, Promotion, etc.), company hierarchy views, and L1–L6 pay grades.<br/><br/>
+      <sub><code>OrangeHRM</code> <code>Vue.js</code> <code>MySQL</code> <code>REST APIs</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Hemathri-8/Hotel-Room-Booking-System">Hotel Room Booking System</a></b><br/>
+      <sub>RESTful booking backend built for data integrity and security.</sub><br/><br/>
+      Handles room reservations with custom date-overlap checks to stop double-bookings, stateless JWT authentication, and BCrypt password hashing.<br/><br/>
+      <sub><code>Java</code> <code>Spring Boot</code> <code>Spring Security</code> <code>MySQL</code> <code>JWT</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Hemathri-8/Vehicle-Rental-System">Vehicle Rental System</a></b><br/>
+      <sub>Modular OOP application for managing rental fleets.</sub><br/><br/>
+      Models multiple vehicle types with dynamic rate calculation, real-time availability tracking, and booking validation.<br/><br/>
+      <sub><code>Java</code> <code>OOP</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>Current Focus</b><br/>
+      <sub>Growing as a backend &amp; full-stack engineer.</sub><br/><br/>
+      Shipping core Java/MySQL modules in an Agile team, debugging root causes cleanly, and exploring Generative AI patterns (LLMs, RAG, Agentic AI).<br/><br/>
+      <sub><code>Java 8+</code> <code>Spring Data JPA</code> <code>RAG</code> <code>LLMs</code></sub>
+    </td>
+  </tr>
+</table>
 
-Currently working as a **Software Engineer Intern** at **Ideagensys Software Pvt Ltd** in Bangalore, and open to **Junior Software Engineer** and **Java Developer** roles.
+---
 
-<br>
+### Core Stack
 
-### Selected Projects
+- **Languages:** Java, Python, JavaScript, SQL
+- **Backend:** Spring Boot, Spring Security, Spring Data JPA, JDBC, REST APIs, JWT, JSP
+- **Frontend & Data:** HTML5, CSS3, MySQL, PostgreSQL
+- **Tools:** Git, GitHub, Maven, IntelliJ IDEA, VS Code, Postman
 
-#### [IdeaGenSysHRMS](https://github.com/Hemathri-8/IdeaGenSysHRMS) — *Custom HRMS Case Study (Internal)*
-Customized HR and employee management platform built on open-source OrangeHRM *(source code private; documentation and sanitized UI showcase)*.
-- Built automatic salary payslip generation workflows from structured employee salary components.
-- Developed an employee letter publishing module covering Offer, Appointment, Experience, Relieving, Increment, and Promotion letters.
-- Restructured pay grade classifications (L1–L6), customized the Company Hierarchy view, and aligned internal UI modules.
-- **Stack:** OrangeHRM · Vue.js · MySQL · REST APIs · XAMPP
+---
 
-#### [Hotel Room Booking System](https://github.com/Hemathri-8/Hotel-Room-Booking-System)
-RESTful reservation backend focused on data integrity, stateless security, and conflict-free bookings.
-- Implemented custom date-overlap validation to prevent double-bookings across rooms and dates.
-- Secured API endpoints with stateless JWT authentication and BCrypt password hashing.
-- **Stack:** Java · Spring Boot · Spring Security · Spring Data JPA · MySQL · JWT · Maven
+### Background
 
-#### [Vehicle Rental System](https://github.com/Hemathri-8/Vehicle-Rental-System)
-Modular Java application built around clean object-oriented design for managing rental fleets.
-- Models multiple vehicle types with dynamic rental rate calculation, availability tracking, and booking validation.
-- **Stack:** Java · OOP
-
-<br>
-
-### Experience
-
-**Software Engineer Intern** · *Ideagensys Software Pvt Ltd, Bangalore*  
-*Nov 2026 – Present*
-- Develop and enhance core application modules using Java and MySQL in an Agile environment.
-- Debug and resolve functional defects in IntelliJ IDEA through root-cause analysis to improve application stability.
-
-**Java Full Stack Developer Intern** · *BDREAMZ Global Solutions Pvt Ltd, Chennai*  
-*Apr 2026 – Sep 2026*
-- Built core banking transaction logic in Java covering deposits, withdrawals, and secure PIN management.
-- Designed relational MySQL schemas with JDBC for ACID-compliant transaction records and mini-statements.
-
-<br>
-
-### Technical Stack
-
-- **Languages:** Java · Python · JavaScript · SQL
-- **Backend & APIs:** Core Java · Java 8+ (Streams, Lambdas) · Spring Boot · Spring Security · Spring Data JPA · JDBC · REST APIs · JWT · JSP
-- **Frontend & Databases:** HTML5 · CSS3 · JavaScript · MySQL · PostgreSQL
-- **Tools & Concepts:** Git · GitHub · Maven · IntelliJ IDEA · VS Code · Postman · OOP · Collections Framework · JSON · Agile
-- **Generative AI:** LLMs · Retrieval-Augmented Generation (RAG) · Prompt Design · Agentic AI
-
-<br>
-
-### Education & Certifications
-
-**B.Tech in Information Technology** — Prathyusha Engineering College, Chennai *(2022–2026)* · CGPA: 7.11
-
-- **Java** — Intellipaat
-- **SQL** — Scaler
-- **REST API** — HackerRank
-- **JavaScript** — HackerRank
-
-<br>
-
-<div align="center">
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Hemathri-8&show_icons=true&theme=transparent&title_color=E2E8F0&icon_color=94A3B8&text_color=94A3B8&hide_border=true" alt="GitHub Stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemathri-8&layout=compact&theme=transparent&title_color=E2E8F0&text_color=94A3B8&hide_border=true" alt="Top Languages" />
-
-</div>
+- **Software Engineer Intern** at *Ideagensys Software Pvt Ltd*, Bangalore *(Nov 2026 – Present)*
+- **Java Full Stack Developer Intern** at *BDREAMZ Global Solutions Pvt Ltd*, Chennai *(Apr 2026 – Sep 2026)*
+- **B.Tech in Information Technology** — Prathyusha Engineering College, Chennai *(2022–2026)*
+- **Certifications:** Java (Intellipaat) · SQL (Scaler) · REST API & JavaScript (HackerRank)
